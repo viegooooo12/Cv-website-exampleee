@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Djembar — Fullstack Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">WW</div>
+    <ul class="nav__links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+    </ul>
+    <a href="#contact" class="btn btn--nav">Contact Me</a>
+    <button class="nav__toggle" aria-label="menu">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <span class="hero__badge">&#9679; Available for new projects</span>
+      <h1 class="hero__title">Hi, I'm<br><span class="hero__name">Djembar.</span></h1>
+      <p class="hero__sub">A <strong>Fullstack Web Developer</strong> based in Indonesia · I craft accessible, pixel-perfect, and performant web experiences using modern technologies.</p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Contact Me <span>→</span></a>
+        <a href="#" class="btn btn--ghost">Download CV ↓</a>
+      </div>
+    </div>
+    <div class="hero__photo-wrap">
+      <div class="hero__glow"></div>
+      <div class="hero__frame">
+        <img src="pic1.png" alt="Djembar" class="hero__photo"/>
+      </div>
+      <div class="hero__dot hero__dot--1"></div>
+      <div class="hero__dot hero__dot--2"></div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="tech" id="about">
+    <h2 class="section__title">Technological Foundation</h2>
+    <p class="section__sub">The modern tools I use to bring products to life.</p>
+    <div class="tech__marquee">
+      <div class="tech__track">
+        <span class="tech__item">⚛ React</span>
+        <span class="tech__item">▲ Next.js</span>
+        <span class="tech__item">🔥 Astro</span>
+        <span class="tech__item">⚡ Nuxt.js</span>
+        <span class="tech__item">JS Javascript</span>
+        <span class="tech__item">TS TypeScript</span>
+        <span class="tech__item">💨 Tailwind CSS</span>
+        <span class="tech__item">🐘 PHP</span>
+        <span class="tech__item">🟢 Node.js</span>
+        <span class="tech__item">🚀 Express.js</span>
+        <span class="tech__item">🐹 Golang</span>
+        <span class="tech__item">🎯 Laravel</span>
+        <span class="tech__item">⚗ Filament</span>
+        <span class="tech__item">🔷 Inertia.js</span>
+        <!-- duplicate for loop -->
+        <span class="tech__item">⚛ React</span>
+        <span class="tech__item">▲ Next.js</span>
+        <span class="tech__item">🔥 Astro</span>
+        <span class="tech__item">⚡ Nuxt.js</span>
+        <span class="tech__item">JS Javascript</span>
+        <span class="tech__item">TS TypeScript</span>
+        <span class="tech__item">💨 Tailwind CSS</span>
+        <span class="tech__item">🐘 PHP</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <h2 class="section__title">Beyond Just Coding</h2>
+    <p class="section__sub">I provide holistic web solutions, applying Gestalt principles to both design and code architecture.</p>
+    <div class="services__grid">
+      <div class="service-card">
+        <div class="service-card__icon">🗄</div>
+        <h3>Fullstack Web Development</h3>
+        <p>Building comprehensive web solutions. I handle everything from the database architecture to the pixel-perfect frontend interface using the Next.js ecosystem.</p>
+      </div>
+      <div class="service-card service-card--accent">
+        <div class="service-card__icon">🎨</div>
+        <h3>UI Implementation</h3>
+        <p>Translating Figma designs into responsive, interactive code with Tailwind CSS.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">⚙</div>
+        <h3>Backend Engineering</h3>
+        <p>Robust API design, database modeling (SQL & NoSQL), and secure authentication systems.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">🚀</div>
+        <h3>Performance & SEO</h3>
+        <p>Optimizing Core Web Vitals, server-side caching, and technical SEO structure.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+    <h2 class="section__title">Portfolio</h2>
+    <p class="section__sub">Selected projects showcasing my fullstack capabilities.</p>
+    <div class="portfolio__grid">
+      <div class="portfolio-card">
+        <div class="portfolio-card__img" style="background:linear-gradient(135deg,#0d2e1a,#1a4a2e)">
+          <span class="portfolio-card__tag">Next.js · TypeScript</span>
+        </div>
+        <div class="portfolio-card__body">
+          <h3>E-Commerce Platform</h3>
+          <p>Full-featured online store with cart, payments, and admin dashboard.</p>
+          <a href="#" class="portfolio-card__link">View Project →</a>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-card__img" style="background:linear-gradient(135deg,#0d1a2e,#1a2e4a)">
+          <span class="portfolio-card__tag">Laravel · Inertia</span>
+        </div>
+        <div class="portfolio-card__body">
+          <h3>SaaS Management App</h3>
+          <p>Multi-tenant SaaS with roles, billing integration, and analytics.</p>
+          <a href="#" class="portfolio-card__link">View Project →</a>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-card__img" style="background:linear-gradient(135deg,#1a0d2e,#2e1a4a)">
+          <span class="portfolio-card__tag">React · Golang</span>
+        </div>
+        <div class="portfolio-card__body">
+          <h3>Real-time Dashboard</h3>
+          <p>Live data visualization platform with WebSocket-powered updates.</p>
+          <a href="#" class="portfolio-card__link">View Project →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="certificates" id="certificates">
+    <h2 class="section__title">Certificates</h2>
+    <p class="section__sub">Recognitions and credentials from my continuous learning journey.</p>
+    <div class="certs__grid">
+      <div class="cert-card">
+        <div class="cert-card__icon">🏆</div>
+        <h4>Meta Front-End Developer</h4>
+        <span>Meta · 2023</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-card__icon">🎓</div>
+        <h4>AWS Cloud Practitioner</h4>
+        <span>Amazon · 2023</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-card__icon">⚡</div>
+        <h4>Google UX Design</h4>
+        <span>Google · 2022</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-card__icon">🔐</div>
+        <h4>Web Security Fundamentals</h4>
+        <span>freeCodeCamp · 2022</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <h2 class="section__title">Let's Work Together</h2>
+      <p class="section__sub">Have a project in mind? I'd love to hear about it. Let's build something great.</p>
+      <form class="contact__form" onsubmit="handleSubmit(event)">
+        <div class="form__row">
+          <input type="text" placeholder="Your Name" required class="form__input"/>
+          <input type="email" placeholder="Your Email" required class="form__input"/>
+        </div>
+        <input type="text" placeholder="Subject" class="form__input form__input--full"/>
+        <textarea placeholder="Your Message" rows="5" class="form__input form__input--full"></textarea>
+        <button type="submit" class="btn btn--primary form__btn">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="nav__logo">WW</span>
+      <p class="footer__copy">© 2024 Djembar · Fullstack Web Developer</p>
+      <div class="footer__socials">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
